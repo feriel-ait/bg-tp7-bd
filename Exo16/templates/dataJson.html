@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Données JSON</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Contenu de la table au format JSON (voir slide 103) -->
+    <main>
+        <pre>{{ data|tojson(indent=2) }}</pre>
+        <a class="btn" href="/">Retour</a>
+    </main>
+</body>
+</html>

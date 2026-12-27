@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>formDelete</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Formulaire Delete (voir slide 107) -->
+    <form action="/deletePerson" method="POST">
+        <p><label for="form_id">id:</label>
+        <input type="text" name="valId" id="form_id" inputmode="numeric" required></p>
+        <button type="submit" class="btn delete">Supprimer</button>
+        <a class="btn" href="/">Annuler</a>
+    </form>
+</body>
+</html>

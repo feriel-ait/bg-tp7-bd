@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>formAdd</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <!-- Formulaire Add (voir slide 107) -->
+    <form action="/addPerson" method="POST">
+        <p><label for="form_nom">Nom:</label>
+        <input type="text" name="valNom" id="form_nom" required maxlength="20"></p>
+        <p><label for="form_prenom">Prénom:</label>
+        <input type="text" name="valPrenom" id="form_prenom" required maxlength="20"></p>
+        <p><label for="form_points">Points:</label>
+        <input type="text" name="valPoints" id="form_points" pattern="[0-9]+([.][0-9]+)?" inputmode="decimal" required></p>
+        <button type="submit" class="btn add">Ajouter</button>
+        <a class="btn" href="/">Annuler</a>
+    </form>
+</body>
+</html>
